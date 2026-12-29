@@ -7,6 +7,10 @@ rgs_detail = {
     name     = "Infra_RG12"
     location = "Central India"
   }
+  "rg3" = {
+    name     = "Infra_RG13"
+    location = "Central India"
+  }
 
 }
 
